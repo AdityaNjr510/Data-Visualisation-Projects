@@ -1,6 +1,6 @@
-# Homework #1: D3 Simple
+# Project #1: D3 Simple
 
-The purpose of this homework is to teach you some basic grammar and functionalities contained in D3.js:
+The purpose of this project is to teach you some basic grammar and functionalities contained in D3.js:
 
 * Loading from two datasets
 * Performing DOM selection
@@ -12,7 +12,7 @@ The purpose of this homework is to teach you some basic grammar and functionalit
 * Adding axis labels
 * Creating circles and lines in svg
 
-The starter codes for homework assignments uses D3 v7. You should use D3 v7 for your homeworks and project. If you are referencing online code tutorials, keep in mind that syntax may slightly change between versions! Be sure to also check the latest D3 documentation.
+The starter codes for project assignments uses D3 v7. You should use D3 v7 for your projects and project. If you are referencing online code tutorials, keep in mind that syntax may slightly change between versions! Be sure to also check the latest D3 documentation.
 
 
 
@@ -24,11 +24,11 @@ This assignment uses two csv files in the `dataset/` folder: `females_data.csv` 
 ## To start the assignment
 
 * Clone this code to your local machine.
-* Using a local server (such as HTTP Simple Server), open the **index.html** file. Remember, homeworks will be graded using Firefox and Python's HTTP Simple Server.
+* Using a local server (such as HTTP Simple Server), open the **index.html** file. Remember, projects will be graded using Firefox and Python's HTTP Simple Server.
 * Modify the source code according to the instructions below.
 * Commit and push the code back to this repository to submit your assignment. The finished page in `index.html` should look like this:
 
-![Completed Assignment](homework-1/img/completed.png)
+![Completed Assignment](project-1/img/completed.png)
 
 ## Assignment Steps
 
@@ -85,16 +85,10 @@ Instead of simply redrawing the chart in Step 7 when a user selects a different 
 
 ---
 
-## Grading
 
-This assignment is worth 10 points.
-- (1 pt each) Steps 0, 1, 2, 3, 6, and 7
-- (2 pts each) Steps 4 and 5
+# Project #2: Linking Charts and Adding Interactivity
 
-
-# Homework #2: Linking Charts and Adding Interactivity
-
-The purpose of this homework is to give you practice interactively building and linking more complex visualizations together in D3. By the end of this assignment you should be able to:
+The purpose of this project is to give you practice interactively building and linking more complex visualizations together in D3. By the end of this assignment you should be able to:
 
 - Dynamically create and parse a string dataset in JavaScript
 - Visualize a hierarchical dataset in a treemap and a flow dataset in a Sankey diagram
@@ -103,7 +97,7 @@ The purpose of this homework is to give you practice interactively building and 
 
 The screenshot below shows an example of what your finished interface will look like.
 
-![imgs/interface.png](homework-2/imgs/interface.png)
+![imgs/interface.png](project-2/imgs/interface.png)
 
 ## Overview
 
@@ -164,7 +158,7 @@ When the user enters a set of text in the top panel and then clicks on the `Subm
 | 🔍 **Hint:** Make sure your dataset is in the correct form when creating the treemap. The D3 Graph Gallery tutorial, for example, links to a JSON file that shows a correct hierarchical/nested dataset that is suitable for the `d3.treemap()` funcion.
 
 
-![homework-2/imgs/hover.gif](homework-2/imgs/tooltip_treemap.gif)
+![project-2/imgs/hover.gif](project-2/imgs/tooltip_treemap.gif)
 
 ## Step 2: Displaying a Sankey chart
 
@@ -178,7 +172,7 @@ When the user clicks on a rectangle in the treemap, draw a Sankey diagram in the
 | 🔍 **Hint:** D3 does not contain a `sankey` function in its base library, so you'll need to import one. There are several libraries out there; for my demo code, I used the `d3-sankey.min.js` library linked here: [Sankey Diagram with D3 v7
 ](https://gist.github.com/d3noob/31665aced416f27abca4fa46f5f4b568). Similar to the treemap above, pay careful attention with building your dataset so it runs correctly in the Sankey algorithm you use.
 
-![homework-2/imgs/hover.gif](homework-2/imgs/click_treemap.gif)
+![project-2/imgs/hover.gif](project-2/imgs/click_treemap.gif)
 
 ## Step 3: Add a hover tooltip to the two charts
 
@@ -204,20 +198,12 @@ You can receive up to four extra credit points for this assignment. Each bullet 
 - Implement linked highlighting between the treemap and Sankey chart. For example, when a rectangle in the treemap is hovered over, highlight the rectangle in the treemap and in the Sankey diagram. For example, you could make the border a little thicker and change its stroke color to an easily visible highlight color to do this. Likewise, when a user hovers over a rectangle in the Sankey diagram, highlight all other rectangles in the Sankey and treemap that contain that character.
 - Extend the linked highlighting to also highlight characters in the `textarea`. In other words, when you hover on a rectangle in the treemap or Sankey, highlight instances of that character in the text box. Likewise, think about how to smartly implement this in the Sankey chart: do you want to highlight _all_ instances of a character, or only ones that are part of the Sankey's currently shown chart? Also consider color: what color should you use to highlight the characters in the text box? If your color map uses very saturated colors, you might want to use a lighter shade (or a shade with partial opacity) to make it easy to still read the words in the text box. Note that the "base" `textarea` does not support highlighting individual characters, so you'll have to figure out a creative way to accomplish this, either by swapping out the `textarea` for different HTML elements (while maintaining the look and feel), or some other solution ([like this](https://codersblock.com/blog/highlight-text-inside-a-textarea/)). Note that I haven't tested this link out, so I am not sure if will work! :-)
 
-## Grading
-
-This assignment is worth 10 points.
-
-- Step 0 is worth 1 point
-- Step 1 is worth 3 points
-- Step 2 is worth 3 points
-- Step 3 is worth 3 points
-- The Extra Credit is worth up to 4 bonus points
+---
 
 
-# Homework #3: D3 Transitions
+# Project #3: D3 Transitions
 
-In this homework, you'll apply knowledge about D3 transitions and joins to create a linked scatter plot and animated box plot. [Boxplots](https://shiny.ovpr.uga.edu/iblir/Lab3/#section-introduction) (sometimes called box-and-whisker plots) show summary statistics about a quantitative attribute. Your box plot will be linked to the scatter plot via lasso interactions. That is, when a user lassos a selection of data points in the scatter plot, the box plot will be drawn (or updated) using D3-based animations.
+In this project, you'll apply knowledge about D3 transitions and joins to create a linked scatter plot and animated box plot. [Boxplots](https://shiny.ovpr.uga.edu/iblir/Lab3/#section-introduction) (sometimes called box-and-whisker plots) show summary statistics about a quantitative attribute. Your box plot will be linked to the scatter plot via lasso interactions. That is, when a user lassos a selection of data points in the scatter plot, the box plot will be drawn (or updated) using D3-based animations.
 
 This assignment is worth 10 points. It will include the following aspects:
 
@@ -228,13 +214,13 @@ This assignment is worth 10 points. It will include the following aspects:
 
 We don't give you any starter code for this assignment: you'll have to create everything from scratch, including making the `index.html` page. You have the freedom to stylize your chart (and webpage) as desired, though points will be deducted for sloppy design (in other words, you should apply good principles of styling, UI, and UX design that we have been teaching in lectures).
 
-> ❗️ This homework asks you to perform very specific animations and interactions. Be sure to carefully read the steps below!
+> ❗️ This project asks you to perform very specific animations and interactions. Be sure to carefully read the steps below!
 
 > ❗️ As always, the sharing and copying code with other students is considering cheating, as is using ChatGPT, Coding co-pilots, or other generative AI. Passing off (part of) a codebase from someone else as your own is also plagiarism.
 
 ## Step 1: Create your initial page
 
-Name your html file `index.html`. Create three panels on your page: one will be a control panel, one will hold the scatter plot, and one will hold the box plots. The exact layout and sizing is up to you, but I recommend you make your overall page no wider than ~1400-1920 px. (It's fine if you have to scroll to see everything.) At the top of the page, add a title for the homework, your name, and an email (similar to prior homeworks).
+Name your html file `index.html`. Create three panels on your page: one will be a control panel, one will hold the scatter plot, and one will hold the box plots. The exact layout and sizing is up to you, but I recommend you make your overall page no wider than ~1400-1920 px. (It's fine if you have to scroll to see everything.) At the top of the page, add a title for the project, your name, and an email (similar to prior projects).
 
 For this assignment, you will store your CSS and Javascript code in their own files, naming the files with your ASURITE. For example, I would name my files `cbryan16.css` and `cbryan16.js`, and link to them from my `index.html`.
 
@@ -309,10 +295,12 @@ There are three ways you can potentially receive extra credit for this assignmen
 - When the user changes between datasets, instead of simply erasing/redrawing the dataset in the scatter plot, use D3 animations to make this change look nicer or poppier (e.g., via fade out/ins, or flying in the points from offscreen, etc.). (+1)
 - Add a control in your control panel that lets the user toggle between showing the box plot and a violin plot in the box plot panel. When clicked, you should animate the box plot's box into the violin plot's kernel density plot (or vice versa). The specifics of the violin plot encodings and styling are up to you, but make it look nice (e.g., do you want to keep the whiskers or remove them? if you remove them, should you use an animation to do so?). You'll likely find D3's [shape tweening](https://observablehq.com/@d3/shape-tweening) functions helpful for this. (+2)
 
+---
 
-# Homework #4: Argumentative Vis
 
-In this homework, you will create a pair of data visualizations that argue for opposing viewpoints, using the same base dataset.
+# Project #4: Argumentative Vis
+
+In this project, you will create a pair of data visualizations that argue for opposing viewpoints, using the same base dataset.
 
 Your completed submission should include the following files:
 * `index.html`: The webpage with the visualizations.
@@ -331,7 +319,7 @@ First, find a dataset about a "controversial" topic. In other words, you want a 
 
 Next, create your `index.html` page with two visualizations placed side-by-side (one on the left, one on the right). The two visualizations should use the same base dataset. Not all attributes are required to be the the same, and you are free to preprocess the data differently for each visualization (if desired), including aggregating data, filtering data, creating derived attributes, etc. but use the same source must be used. (In other words, you cannot go find two datasts and merge them together.) Your charts should also be static (i.e., no interactions, animations, etc.).
 
-Above the two charts, add your name and email, and a title for the assignment (similar to prior homeworks). Then, in 1-2 paragraphs, briefly introduce your topic, explain why it is considered controversial, and provide a link to the source dataset you use. Below this, put your two visualizations side-by-side. The left-side visualization should be rhetorically framed to argue "in support" of the topic in some way, and the right-side visualization should be rhetorically framed to take the opposite perspetive (i.e., arguing against the topioc or viewpoint). 
+Above the two charts, add your name and email, and a title for the assignment (similar to prior projects). Then, in 1-2 paragraphs, briefly introduce your topic, explain why it is considered controversial, and provide a link to the source dataset you use. Below this, put your two visualizations side-by-side. The left-side visualization should be rhetorically framed to argue "in support" of the topic in some way, and the right-side visualization should be rhetorically framed to take the opposite perspetive (i.e., arguing against the topioc or viewpoint). 
 
 > 🔍 One way to consider this is by posing the topic as a question, and the two visualizations are two opposite answers it. The left-visualization could supports the "Yes" answer, and the right-visualization supports the opposite "No" answer. You can also frame it like a debate: one "team" (the left visualization) argues the affirmative position, while the other (the right visualization) argues the negative. 
 
@@ -345,21 +333,16 @@ For each of the charts, include a title that's specific to that chart (this titl
 
 Below the two visualizations/titles/captions, add two writeups (one for the left chart, and one for the right), that describe the specific rhetorical techniques or framing effects you are using for each chart, and describe why you think they're persuasive. You should explicitly reference techniques from the lecture/paper!
 
-## Grading 
-
-This assignment is worth 10 points. Be sure to organize and lay out your page nicely, with nicely styled elements. Up to +2 bonus points will be considered for submissions that go above and beyond (e.g., creating particularly compelling or impressive argumentative visualizations). Extra credit points (or a lack thereof) are not reviewable based on grade appeals.
-
-> ❗️ In previous years, students have posted this assignment as a part of their online portfolios. While we cannot prohibit you from reviewing such charts, you are not allowed to use their code, and we highly recommend not even looking at these until you submitted the assignment. Copying someone else's code/arguments is considered plagiarism.
+---
 
 
+# Project #5: Custom Visualization Design
 
-# Homework #5: Custom Visualization Design
-
-In this homework, you will create a unique visualization that goes beyond the "common chart types" that you already exist. **This assignment is worth 10 points.**
+In this project, you will create a unique visualization that goes beyond the "common chart types" that you already exist. **This assignment is worth 10 points.**
 
 The audience for this visualization is visitors to a musuem. The goal is to create a visually interesting and informative visualization graphic/infographic exhibit that communicates (some or all of) the dataset effectively and in a creative manner (as opposed to supporting in-depth analysis such as might be done by domain experts).
 
-There are four datasets available for this homework (choose one).
+There are four datasets available for this project (choose one).
 
 * NYC Central Park Squirrel Census ([source](https://data.cityofnewyork.us/Environment/2018-Central-Park-Squirrel-Census-Squirrel-Data/vfnx-vebw/about_data)): Data for 3,023 squirrel sightings in Central Park during 2018
 * Mars Craters ([source](https://www.kaggle.com/datasets/codebreaker619/mars-crater-study-dataset)): a global dataset for ~380k craters on Mars
