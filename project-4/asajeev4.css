@@ -1,0 +1,25 @@
+.myContainer {
+    margin:auto;
+    width:1440px;
+    text-align: center;
+}
+.toptext-container {
+    width:1440px;
+    text-align: center;
+    font-size: 12px;
+    }
+.bottomtext-container {
+    display: inline-block;
+    vertical-align: top;
+    width:700px;
+    text-align: center;
+    font-size: 12px;
+    }
+.graph-container {
+    display: inline-block;
+    width: 45%;
+    margin-left: 10px;
+    margin-right: 10px;
+    border: 2px solid black;
+    border-radius: 10px;
+}

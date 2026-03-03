@@ -1,0 +1,44 @@
+.myContainer {
+    margin:auto;
+    width:5200px;
+    text-align: center;
+}
+.graph-container {
+    display: inline-block;
+    background-image: url('images/map.jpg');
+    border: 3px solid black;
+}
+.graph-container-2 {
+    width:500px;
+    height:500px;
+    background-color: #dfcfac;
+    border: 3px solid black;
+    text-align: left;
+    position: fixed;
+    transform: translate(50%, -50%);
+    top: 50% ;
+    left: 45%;
+    border-radius: 20px;
+}
+
+.text-container {
+    width:720px;
+    text-align: center;
+    font-size: 12px;
+    background-color: #dfcfac;
+    border: 3px solid black;
+    transform: translate(15%, -20%);
+    border-radius: 20px;
+    padding: 10px;
+    }
+
+.left-align {
+text-align: left;
+}
+
+h1 {
+    margin-left: 650px;
+  }
+h3 {
+    margin-left: 750px;
+  }

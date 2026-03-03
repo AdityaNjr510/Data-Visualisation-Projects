@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang='en'>
+    <head>
+        <title>Homework #4: Argumentative Vis - CSE 578 - Spring 2024</title>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0/dist/css/bootstrap.min.css" />
+        <link rel="stylesheet" type="text/css" href="asajeev4.css" />
+        <script src="https://d3js.org/d3.v7.min.js"></script>
+        
+    </head>
+    <body>
+        <div class="myContainer">
+            <h1 class="text-center">Homework #4: Argumentative Vis</h1>
+            <h3 class="text-center">Aditya Sajeev - asajeev4@asu.edu</h3>
+            <hr>
+
+            <div class="toptext-container">
+                The debate over what influences students' academic performance in math, reading, and writing is multifaceted, reflecting broader discussions on education policy and equity.
+                On one side, the argument posits that scores are predominantly a result of how well students prepare, specifically through engagement in test preparation courses.
+                This perspective suggests a somewhat linear relationship between the effort invested in structured preparation and the outcomes as measured by academic scores.
+                Proponents of this view advocate for increased access to and emphasis on test preparation resources, arguing that such a focus can democratize academic achievement by making the tools for success universally available.
+                Contrastingly, the opposing viewpoint argues that focusing solely on test preparation ignores the intricate web of socio-economic and cultural factors that significantly influence academic performance.
+                This perspective highlights the importance of variables such as gender, race/ethnicity, parental level of education, and even the type of lunch students receive, suggesting these factors intertwine to shape educational outcomes.
+                From this viewpoint, academic achievement is not just the product of individual effort in preparation but also of systemic and structural conditions that either enable or hinder a student's ability to excel.
+                These contrasting interpretations underscore the complexity of addressing academic achievement determinants.
+                The preparation-focused argument appeals to the idea of meritocracy, implying that equal preparation can lead to equal opportunities for success.
+                However, the broader-factors argument brings to light the reality that students do not start from a level playing field, with disparities in socio-economic status, access to resources, and cultural capital profoundly affecting academic outcomes.
+                The ongoing debates around these viewpoints reflect broader societal discussions about fairness, opportunity, and what measures should be taken to ensure equitable educational outcomes.
+                Recognizing the multifaceted nature of academic achievement is crucial in formulating policies that not only emphasize preparation but also address the broader socio-economic and cultural disparities that influence educational success.
+                As such, the discourse around academic performance and how best to support it continues to evolve, embodying the challenge of providing a holistic and inclusive approach to education.
+            </div>
+            <br>
+
+            <div id="graph1_div" class="graph-container">
+            </div>
+            <div id="graph2_div" class="graph-container">
+            </div>
+
+            <br><br>
+            <div class="bottomtext-container">
+                The prevailing belief is that students' scores in math, reading, and writing are primarily determined by their level of preparation for the tests.
+                According to this viewpoint, factors such as completing test preparation courses significantly impact students' performance, overshadowing other variables like gender, race/ethnicity, parental level of education, and lunch quality.
+                Proponents of this argument emphasize the importance of focused and structured preparation, suggesting that students who diligently engage in test preparation courses tend to achieve higher scores across all subjects.
+                <br><br>
+                The data visualization presented categorizes test scores from students across strong, weak, and neutral demographics into two distinct groups based on the level of test preparation: none and complete.
+                When students have not prepared for the test, the visualization clearly illustrates that demographics influence test scores, as there is a noticeable dispersion of scores across the three demographic groups.
+                However, in the scenario where students are fully prepared, the data points converge within the same area, regardless of demographic background. This pattern underscores a crucial insight: preparation level significantly outweighs demographic factors in impacting test scores.
+                In fact, a recent <a href="https://www.pewresearch.org/social-trends/2019/05/22/a-rising-share-of-undergraduates-are-from-poor-families-especially-at-less-selective-colleges/">study</a> shows that a rising share of undergraduates are from poor families, especially at less selective colleges.
+            </div>
+            <div class="bottomtext-container">
+                In contrast, an opposing perspective argues that students' scores are influenced by a multitude of factors beyond just test preparation.
+                While acknowledging the significance of preparation courses, proponents of this view assert that variables such as gender, race/ethnicity, parental level of education, and lunch quality play significant roles in shaping students' academic performance.
+                This viewpoint highlights the complex interplay between socioeconomic background, cultural factors, and educational resources, suggesting that a holistic approach is needed to understand and address disparities in student achievement.
+                Advocates for this argument advocate for comprehensive interventions that address systemic inequalities and provide equitable opportunities for all students to succeed academically.
+                <br><br>
+                The data visualization presented here is a parallel plot that incorporates various demographics, including gender, race/ethnicity, parental level of education, and lunch quality.
+                These demographics are juxtaposed against academic performance, categorized into good, average, and bad grades, which are distinguished by color. Notably, all three colors—representing the different grades—intersect almost all points across the demographic categories.
+                This pattern suggests that each of these demographics plays a significant role in academic performance, as there isn’t a singular demographic factor that stands out as a determinant for good, average, or bad grades.
+            </div>
+        </div>
+        <script src="asajeev4.js"></script>
+    </body>
+</html> 
